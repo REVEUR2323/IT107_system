@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri Marketplace & eCommerce Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-html">
+        <header class="navbar">
+        <div class="logo">Agri Marketplace & eCommerce</div>
+        <ul class="navbar-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="register.html" class="nav-link nav-register">Register</a></li>
+        </ul>
+    </header>
+    <div class="background-section">
+           
+            <img src="../LoginMan.png" alt="login-man" class="login-man">
+        </div>
+    <div class="login-container">
+        
+        <div class="-login-form-section">
+            <main class="login-main">
+                <form class="login-form" action="login.php" method="POST" aria-labelledby="loginFormTitle" autocomplete="on">
+                    <h2 id="loginFormTitle">Login</h2>
+                    <div class="form-group">
+                        <label for="id-number">ID Number</label>
+                        <input type="text" id="id-number" name="id-number" required aria-required="true" autocomplete="username" placeholder="ID Number">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required aria-required="true" autocomplete="current-password" placeholder="Password">
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                    <button type="submit" aria-label="Login">Login</button>
+                    <div class="create-account-text">
+                        Don't have an account? <a href="register.html" class="create-account-link">Create Account</a>
+                    </div>
+                </form>
+            </main>
+        </div>
+    </div>
+     <div class="login-wave-container"> 
+              <div class="login-wave-container">
+  <svg class="login-wave" viewBox="0 20 100 100" preserveAspectRatio="none">
+    <path d="M0,20 Q1,80 90,40 T900,900 V100 H0 Z" fill="#2e432c" />
+  </svg>
+</div>
+        
+
+
+             </div>
+    <footer class="login-footer">
+        <p>© <span id="year"></span> Agri Marketplace & eCommerce.</p>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    </div>
+</body>
+</html>

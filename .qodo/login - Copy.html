@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri Marketplace & eCommerce Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Agri Marketplace & eCommerce</div>
+        <ul class="navbar-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="register.html" class="nav-link nav-register">Register</a></li>
+        </ul>
+    </header>
+    <div class="login-container">
+        <div class="background-section">
+            <div class="wave-container">
+                <svg class="wave" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,30 C25,40 50,10 75,20 C85,25 100,5 100,20 L100,40 L0,40 Z" fill="#2e432c"/>
+                </svg>
+            </div>
+            <img src="../LoginMan.png" alt="login-man" class="login-man">
+        </div>
+        <div class="form-section">
+            <main class="login-main">
+                <form class="login-form" action="login.php" method="POST" aria-labelledby="loginFormTitle" autocomplete="on">
+                    <h2 id="loginFormTitle">Login</h2>
+                    <div class="form-group">
+                        <label for="id-number">ID Number</label>
+                        <input type="text" id="id-number" name="id-number" required aria-required="true" autocomplete="username" placeholder="ID Number">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required aria-required="true" autocomplete="current-password" placeholder="Password">
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                    <button type="submit" aria-label="Login">Login</button>
+                    <div class="create-account-text">
+                        Don't have an account? <a href="register.html" class="create-account-link">Create Account</a>
+                    </div>
+                </form>
+            </main>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>© <span id="year"></span> Agri Marketplace & eCommerce.</p>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

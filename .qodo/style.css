@@ -1,0 +1,725 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  
+    height: 100vh;
+   
+
+}
+
+
+
+/* --- Background and Wave Section --- */
+
+.wave-container {
+  .wave-container {
+    margin-top: 0; /* Remove extra margin so wave stays at the bottom */
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    z-index: 1;
+}
+}
+
+.wave {
+    width: 100%;
+    height: 100%;
+    fill: #55a84e;
+    
+}
+
+
+
+
+/* --- Form Section --- */
+.form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-left: 100px;
+    flex-direction: column;
+    padding: 16px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    max-width: 400px;      /* Make the form smaller */
+    
+    height: 600px;
+    position: relative; /* Add this */
+    z-index: 3;         /* Add this */
+}
+.form-description{
+    margin-top: 5px;
+}
+/* --- Header Section --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 60px;
+    background-color: #2e432c;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.navbar-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 8px 20px;
+    border-radius: 6px;
+    transition: background 0.3s, color 0.3s;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #55a84e;
+    color: #fff;
+}
+
+.nav-register {
+    background-color: #55a84e;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    border: none;
+    transition: background 0.3s;
+}
+
+.nav-register:hover {
+    background-color: #498a44;
+    color: #e0ffe0;
+}
+
+/* --- Main Content --- */
+
+
+.register-form {
+    max-width: 240px;      /* Make the form smaller */
+    gap: 8px;             /* Reduce gap between fields */
+     max-width: 400px;      /* Make the form smaller */
+    margin: 0 auto;
+    height: 600px;
+}
+
+.register-form h2 {
+    font-size: 1.3rem;     /* Smaller heading */
+    margin-bottom: 12px;
+}
+
+.form-description {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    display: none;
+}
+
+.form-group input,
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 7px 10px;     /* Smaller input fields */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+}
+
+.background-section{
+    margin-top: 10px;
+}
+
+/* Add these styles to your style.css for register.html layout */
+.register.wave.container{
+    font-size: 12px;
+    margin-top: 500x;
+   
+}
+footer{
+      width: 100%;
+    text-align: center;
+    padding: 18px 0 8px 0;
+    color: #ffffff;
+    font-size: 0.95rem;
+
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: block;
+}
+.register-container-wrapper {
+    display: flex;
+    justify-content: left;
+    
+    
+    justify-content: center;
+    height: 100px;
+    
+}
+.register-main-content{
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+   
+    margin-left: 0;
+     height: 100px;
+     position: relative; /* Add this */
+    z-index: 2;         /* Add this */
+}
+.background-section {
+    margin-top: 0;
+}
+
+.farmer-woman {
+    width: 450px;
+    height: 80vh;
+}
+
+.form-section {
+    margin-top: 0;
+    position: relative; /* Add this */
+    z-index: 3;         /* Add this */
+    background-color: white;
+}
+
+.icon-input-flex {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wave-container {
+    margin-top: 0;
+    width: 100%;
+    height: 200px;
+    position: relative;
+    z-index: 1; /* Lower than form-section */
+}
+
+
+/* login*/
+.login-html{
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    box-sizing: border-box;
+    overflow-y: hidden; /* Prevent vertical scrolling */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    position: relative;
+
+}
+.login-form-section{
+  
+
+}
+.login-container {
+    display: flex;
+    width: 500px;
+    height: 400px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+
+    background-color: white;
+    margin-left: 60%;
+    margin-top: 60px;
+    bottom: 0;
+}
+.login-main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    margin-left: 40%;
+    width: 300px;
+   
+}
+
+.login-form, .register-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    gap: 18px;
+}
+
+.login-form h2 {
+    font-size: 2rem;
+    color: #3e523b;
+    margin-bottom: 20px;
+}
+
+.forgot-password {
+    text-align: right;
+    font-size: 0.9rem;
+    color: #3e523b;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+button[type="submit"],
+.login-form button {
+    background-color: #55a84e;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+button[type="submit"]:hover,
+.login-form button:hover {
+    background-color: #498a44;
+}
+
+.create-account-text {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.create-account-link,
+.forgot-password,
+.terms-link,
+.privacy-link {
+    color: #55a84e;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+
+.login-man {
+    width: 500px;
+    height: 70vh;
+    position: absolute;
+    bottom: 50px;
+    top: 100px;
+    z-index: 10;
+}
+.login-footer{
+     width: 100%;
+    text-align: center;
+    padding: 18px 0 8px 0;
+    color: #ffffff;
+    font-size: 0.80rem;
+    position: relative;
+  margin-top: 90px;
+}
+.login-wave-container{
+     margin-top: 0; 
+  top: 0;
+   
+    left: 0;
+    width: 100%;
+    height: 20vh;
+    z-index: 1;
+    
+
+}
+.login-wave{
+   
+    width: 100%;
+    height: 40vh;
+    fill: #55a84e;
+    
+
+
+}
+
+/* Dashboard Product Row Layout */
+/* General Body and Main Container */
+
+
+.dashboard-container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    color: white;
+   
+}
+
+/* Header/Navbar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: #2e432c;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.navbar-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 8px 20px;
+    border-radius: 6px;
+    transition: background 0.3s;
+    font-weight: 500;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: #55a84e;
+}
+
+.nav-help {
+    background-color: #55a84e;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.all-categories {
+    border: none;
+    padding: 8px 12px;
+    background-color: #e0e0e0;
+    border-right: 1px solid #ccc;
+    outline: none;
+}
+
+.search-bar {
+    border: none;
+    padding: 8px 12px;
+    width: 300px;
+    outline: none;
+}
+
+.search-btn {
+    border: none;
+    background-color: #fff;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+}
+
+.user-profile .profile-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+
+.user-profile .user-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 280px;
+    background-color: #eae5e5;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 20px;
+}
+
+.sidebar h3 {
+    color: #55a84e;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #f0f0f0;
+}
+
+.sidebar .fas {
+    float: right;
+    margin-top: 5px;
+    color: #888;
+}
+
+.sidebar hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
+
+.our-services h4 {
+    margin: 0;
+    font-size: 1rem;
+    color: #55a84e;
+}
+
+.our-services p {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 5px 0 0 0;
+}
+
+/* Main Content & Product Styles */
+.main-content {
+    flex-grow: 1;
+     background-color: #3e523b;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 20px;
+    color: #fffafa;
+}
+
+.tabs {
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 20px;
+}
+
+.tab {
+    text-decoration: none;
+    color: #fffdfd;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 10px 0;
+    transition: color 0.2s;
+}
+
+.tab.active {
+    color: #55a84e;
+    border-bottom: 2px solid #55a84e;
+}
+
+.product-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 18px 16px;
+    text-align: center;
+    width: 160px;
+    flex: 1 1 160px;
+}
+
+.product-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.product-name {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.add-to-cart-btn {
+    background-color: #55a84e;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #498a44;
+}
+
+.add-to-cart-btn i {
+    margin-right: 6px;
+}
+
+/* Footer Styles */
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 18px 0 8px 0;
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 20px;
+}
+/* Index */
+/* Parent container for both columns */
+section.left-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* Ensures equal height */
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+/* Left column styling */
+.left-column {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  padding: 20px;
+ 
+  border-radius: 8px;
+ 
+}
+
+/* Right box styling */
+.right-box {
+  flex: 1;
+  min-width: 250px;
+  max-width: 900px;
+  padding: 20px;
+
+  border-radius: 8px;
+ 
+}
+
+/* Right column content */
+.right-column {
+  padding: 10px;
+  color: #000;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* Info panel styling */
+.info-panel {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #2e432c;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 6px;
+}
+.login-button {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #4CAF50;       /* Green background */
+  color: white;                    /* White text */
+  padding: 12px 24px;              /* Button size */
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;             /* Rounded edges */
+  text-decoration: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Soft shadow */
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #45a049;       /* Slightly darker on hover */
+}
+.marketplace-banner {
+  width: 60%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-left: 53%;
+
+}
+.index-wave-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.index-wave {
+  display: block;
+  w
+  height: 30px;
+}
