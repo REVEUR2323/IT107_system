@@ -15,7 +15,8 @@
       <li><a href="register.html" class="nav-link nav-register">Register</a></li>
     </ul>
   </header>
-  <section class="left-box">
+  <div class="index-all">
+    <section class="left-box">
     <div class="left-column">
       <div class="info-panel">
         <h2>Why Join?</h2>
@@ -48,21 +49,27 @@
           <li>Fair and transparent pricing</li>
           <li>Tools and digital support for growth</li>
         </ul>
-        <img src="../indexManBg.png" alt="Marketplace Banner" class="marketplace-banner">
+
         <div class="login-button">
           <a href="login.php" class="btn">Click here to Login</a>
+          
         </div>
+                <img src="../indexManBg.png" alt="Marketplace Banner" class="marketplace-banner">
       </div>
     </div>
-  </section>
-  <div class="wave-container">
-    <svg class="wave" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,30 C25,40 50,10 75,20 C85,25 100,5 100,20 L100,40 L0,40 Z" fill="#2e432c"/>
-    </svg>
+     <div class="index-wave-container">
+     <svg class="login-wave" viewBox="66 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,0 C0,50 20000,0 60,70 C0,0 1,1 300,0 L1000,0 L0,40 Z" fill="#2e432c"/>
+        </svg>
   </div>
+  <div>
+  </div>
+  </section>
   <footer class="footer">
     <p>© <span id="year"></span> Agri Marketplace & eCommerce.</p>
   </footer>
+  </div>
+ 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>

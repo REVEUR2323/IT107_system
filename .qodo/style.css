@@ -1,87 +1,40 @@
-/* General Styles */
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-  
-    height: 100vh;
-   
-
-}
-
-
-
-/* --- Background and Wave Section --- */
-
-.wave-container {
-  .wave-container {
-    margin-top: 0; /* Remove extra margin so wave stays at the bottom */
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 200px;
-    z-index: 1;
-}
-}
-
-.wave {
-    width: 100%;
-    height: 100%;
-    fill: #55a84e;
+    font-size: 20px;
     
 }
 
 
-
-
-/* --- Form Section --- */
-.form-section {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    margin-left: 100px;
-    flex-direction: column;
-    padding: 16px 20px;
-    background-color: white;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    max-width: 400px;      /* Make the form smaller */
-    
-    height: 600px;
-    position: relative; /* Add this */
-    z-index: 3;         /* Add this */
-}
-.form-description{
-    margin-top: 5px;
-}
-/* --- Header Section --- */
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 40px;
-    height: 60px;
+    height: 40px;
     background-color: #2e432c;
     color: white;
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
 .logo {
-    font-size: 1.3rem;
+    font-size: 18px;
     font-weight: bold;
     color: #fff;
     letter-spacing: 1px;
 }
-
-.navbar-links {
+.navbar-links{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
     list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    gap: 24px;
-    align-items: center;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
 }
+ 
+  
 
 .nav-link {
     color: #fff;
@@ -115,125 +68,350 @@ body {
     color: #e0ffe0;
 }
 
-/* --- Main Content --- */
 
-
-.register-form {
-    max-width: 240px;      /* Make the form smaller */
-    gap: 8px;             /* Reduce gap between fields */
-     max-width: 400px;      /* Make the form smaller */
-    margin: 0 auto;
-    height: 600px;
+.left-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Ensures equal height */
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+   
 }
 
-.register-form h2 {
-    font-size: 1.3rem;     /* Smaller heading */
-    margin-bottom: 12px;
+.left-column {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 8px;
 }
 
-.form-description {
-    font-size: 0.95rem;
+.right-box {
+
+    flex: 1;
+    min-width: 250px;
+    max-width: 900px;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative; /* Allows absolute positioning of children like the banner */
+}
+
+.right-column {
+    padding: 10px;
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 6px;
+    font-size: 20px;
+    position: relative; /* Enable absolute positioning for the marketplace-banner */
+    display: flex;
+    flex-direction: column;
+    height: auto; /* Allow natural height to reduce scrolling */
+}
+
+.info-panel {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #2e432c;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 6px;
+}
+
+.info-panel h2 {
+    /* Specific to info panels in index.html */
+    margin-top: 0;
+}
+
+.keypoints {
+    /* List in right-column of index.html */
+    list-style: none;
+    padding: 0;
+}
+
+.keypoints li {
     margin-bottom: 10px;
 }
 
-.form-group {
+.lead {
+    /* Paragraph in right-column of index.html */
+    font-size: 1.1rem;
     margin-bottom: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
 }
 
-.form-group label {
-    display: none;
-}
-
-.form-group input,
-input[type="text"], input[type="password"] {
-    width: 100%;
-    padding: 7px 10px;     /* Smaller input fields */
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
-    font-size: 0.95rem;
-}
-
-.background-section{
-    margin-top: 10px;
-}
-
-/* Add these styles to your style.css for register.html layout */
-.register.wave.container{
-    font-size: 12px;
-    margin-top: 500x;
-   
-}
-footer{
-      width: 100%;
+.login-button {
     text-align: center;
-    padding: 18px 0 8px 0;
-    color: #ffffff;
-    font-size: 0.95rem;
+    margin-top: 20px;
+    margin-bottom: 20px; /* Add space below button for image alignment */
+    z-index: 2; /* Ensure button stays above the image if overlapping */
+}
 
-    margin: 0 auto;
+.btn {
+    
+    display:flex;
+    justify-content: left;
+    width: 160px;
+   
+    background-color: #4CAF50; /* Green background */
+    color: white; /* White text */
+    padding: 12px 24px; /* Button size */
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px; /* Rounded edges */
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Soft shadow */
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #45a049; /* Slightly darker on hover */
+}
+
+/* --- Adjusted Marketplace Banner (index.html: Positioned to the right of the login button) --- */
+.marketplace-banner {
+    position: absolute;
+    top: 215px; /* Adjusted to align roughly level with the login button (tune based on content height above; e.g., h1 + p + ul ≈ 200-250px + padding) */
+    right: 20px; /* Positions it on the right side within the right-column */
+    width: 35%; /* Reduced width to fit beside the button without overflowing */
+    max-width: 300px; /* Cap the width for responsiveness */
+    height: 60vh;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-left: 0;
+    z-index: 1; /* Ensure it's behind text but visible */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: Add subtle shadow for depth */
+}
+
+/* --- Adjusted Wave Section (index.html: .index-wave-container - Positioned higher to level with the image, reducing scroll need) --- */
+.index-wave-container {
+    position: absolute; /* Changed to absolute for precise positioning relative to .index-all or body */
+    top: 60vh; /* Positions the wave higher, roughly level with the image/banner (60% of viewport height; adjust to 50vh-70vh based on your content/image position to overlap/minimize scroll) */
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    z-index: -1; /* Places wave behind content to avoid blocking */
+    height: 200px; /* Increased height for better visual flow; adjust if needed */
+    pointer-events: none; /* Ensures wave doesn't interfere with clicks */
+}
+
+.index-wave {
+    display: block;
+    height: 100%; /* Full height of container for better coverage */
+    width: 100%;
+    fill: #2e432c; /* Matches the path fill in SVG */
+}
+
+/* Ensure index-all accommodates the wave without extra scroll */
+.index-all {
+    padding-bottom: 100px; /* Add padding to prevent footer from overlapping wave; adjust based on wave height */
+    z-index: 2; /* Above wave */
+}
+
+/* --- Footer (used in index.html) --- */
+.footer {
+   
+    text-align: center;
+    color: #fff0f0;
+    font-size: 0.95rem;
     position: relative;
     z-index: 10;
     bottom: 0;
-    left: 0;
-    right: 0;
-    display: block;
+    margin-top: 120px; /* Add margin to account for higher wave position and reduce overall scroll */
 }
-.register-container-wrapper {
+
+/* ========================================
+   REGISTER.HTML STYLES
+   ======================================== */
+
+/* --- Register Main Content Alignment --- */
+.register-main-content {
     display: flex;
-    justify-content: left;
-    
-    
-    justify-content: center;
-    height: 100px;
-    
-}
-.register-main-content{
-    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
     align-items: flex-start;
-    gap: 40px;
    
-    margin-left: 0;
-     height: 100px;
-     position: relative; /* Add this */
-    z-index: 2;         /* Add this */
+    min-height: 60vh;
+    padding: 24px 0 0 0;
+    background: none;
 }
+
+
+
 .background-section {
-    margin-top: 0;
+    margin-left: 40px;
+    margin-right: 60px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
 }
 
 .farmer-woman {
-    width: 450px;
-    height: 80vh;
+    width: 500px;
+    height: auto;
+    object-fit: contain;
+    display: block;
 }
 
+
+/* --- Form Section --- */
 .form-section {
-    margin-top: 0;
-    position: relative; /* Add this */
-    z-index: 3;         /* Add this */
-    background-color: white;
-}
-
-.icon-input-flex {
+    margin-left: 50px;
     display: flex;
-    align-items: center;
-    gap: 8px;
+    flex-direction: column;
+    justify-content: center;
+}
+/* Form Description */
+
+/* Register Form */
+.register-form {
+    width: 500px; /* Adjusted for better fit within container */
+    gap: 5px; /* Increased gap for better field separation */
+
+    height: auto; /* Allow natural height within the fixed container height */
+    display: flex;
+    flex-direction: column;
+   
+}
+.register-form h2 {
+    font-size: 1.8rem; /* Slightly larger for emphasis */
+   
+    color: #2e432c; /* Match theme color */
+    margin-left: 100%;
+    font-weight: bold;
+}
+/* Section Titles (h3) for form sections */
+.section-title {
+    
+    font-size: 1.2rem;
+    color: #55a84e; /* Green accent for sections */
+    margin: 30px 0 15px 0; /* Space above and below sections */
+    font-weight: 600;
+    border-bottom: 3px solid #55a84e; /* Underline for visual separation */
+    padding-bottom: 10px;
+    text-align: center; /* Center section titles */
+}
+.section-title:first-of-type {
+    margin-top: 0; /* No top margin for the first section */
+    display: flex;
+    justify-content: center;
+}
+/* Form Rows (Grid layout for 2x2 fields) */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Four columns for first row */
+    gap: 10px;
+    
+    
+}
+/* Only for the first row in registration form */
+.register-form .form-row:first-of-type {
+    grid-template-columns: repeat(4, 1fr);
 }
 
-.wave-container {
-    margin-top: 0;
-    width: 100%;
-    height: 200px;
-    position: relative;
-    z-index: 1; /* Lower than form-section */
+
+/* Form Groups */
+.form-group {
+    
+    display: flex;
+    flex-direction: column;
+
+      
+}
+/* Form Group Labels */
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #333;
+   
+}
+/* Formal input box size for forms */
+.form-group input,
+.form-group select,
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"] {
+   
+    width: 95%;         /* Slightly less than 100% for padding */
+    max-width: 320px;   /* Formal, not too wide */
+    min-width: 180px;   /* Prevent too small on small screens */
+    padding: 8px 15px; /* Slightly reduced for formal look */
+    font-size: 1rem;
+    border: 1px solid #ddd; /* Softer, modern border */
+    border-radius: 8px; /* Rounded inputs */
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f9f9f9; /* Light background for inputs */
+}
+/* Style placeholder text for all input fields */
+input::placeholder, 
+input::-webkit-input-placeholder, 
+input:-ms-input-placeholder {
+    font-size: 1.05rem;      /* Slightly larger for formality */
+    letter-spacing: 1px;     /* Space out the placeholder text */
+    color: #888;             /* Subtle color */
+    opacity: 1;              /* Ensure visibility */
 }
 
+/* Focus States for Inputs and Selects */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #55a84e; /* Green focus border to match theme */
+    box-shadow: 0 0 0 3px rgba(85, 168, 78, 0.1); /* Subtle focus ring */
+}
+/* Submit Button for Registration Form */
+.register-form button[type="submit"] {
+    background-color: #55a84e; /* Theme green */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    
+    
+    transition: background-color 0.3s ease;
+    align-self: center; /* Center the button horizontally */
+    width: 100%; /* Full width for prominence and modern look */
+}
 
-/* login*/
-.login-html{
+.register-form button[type="submit"]:hover {
+    background-color: #498a44; /* Darker green on hover */
+}
+/* Terms Text for Registration Form */
+.terms-text {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+/* Terms and Privacy Links */
+.terms-link,
+.privacy-link {
+    color: #55a84e; /* Green links */
+    text-decoration: none;
+    font-weight: 500;
+}
+.terms-link:hover,
+.privacy-link:hover {
+    text-decoration: underline;
+}
+
+/* Wave for register (if applicable) */
+.register.wave.container {
+    font-size: 12px;
+    margin-top: 500px; /* Note: This seems like a potential typo; adjust as needed */
+}
+
+/* ========================================
+   LOGIN.HTML STYLES
+   ======================================== */
+
+.login-html {
     overflow: hidden;
     margin: 0;
     padding: 0;
@@ -243,34 +421,30 @@ footer{
     overflow-y: hidden; /* Prevent vertical scrolling */
     overflow-x: hidden; /* Prevent horizontal scrolling */
     position: relative;
-
 }
-.login-form-section{
-  
 
-}
 .login-container {
     display: flex;
     width: 500px;
     height: 400px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     border-radius: 15px;
-
     background-color: white;
     margin-left: 60%;
     margin-top: 60px;
     bottom: 0;
 }
+
 .login-main {
     flex-grow: 1;
     display: flex;
     justify-content: center;
     margin-left: 40%;
     width: 300px;
-   
 }
 
-.login-form, .register-form {
+.login-form,
+.register-form {
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -326,7 +500,6 @@ button[type="submit"]:hover,
     cursor: pointer;
 }
 
-
 .login-man {
     width: 500px;
     height: 70vh;
@@ -335,96 +508,51 @@ button[type="submit"]:hover,
     top: 100px;
     z-index: 10;
 }
-.login-footer{
-     width: 100%;
+
+.login-footer {
+    width: 100%;
     text-align: center;
     padding: 18px 0 8px 0;
     color: #ffffff;
     font-size: 0.80rem;
     position: relative;
-  margin-top: 90px;
+    margin-top: 90px;
 }
-.login-wave-container{
-     margin-top: 0; 
-  top: 0;
-   
+
+.login-wave-container {
+    margin-top: 0;
+    top: 0;
     left: 0;
     width: 100%;
     height: 20vh;
     z-index: 1;
-    
-
 }
-.login-wave{
-   
+
+.login-wave {
     width: 100%;
     height: 40vh;
     fill: #55a84e;
-    
-
-
 }
 
-/* Dashboard Product Row Layout */
-/* General Body and Main Container */
+/* ========================================
+   DASHBOARD STYLES
+   ======================================== */
 
-
+/* --- General Body and Main Container --- */
 .dashboard-container {
     display: flex;
     padding: 20px;
     gap: 20px;
     color: white;
-   
 }
 
-/* Header/Navbar Styles */
+/* --- Header/Navbar (dashboard variant) --- */
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    /* Overridden for dashboard if needed; base styles already defined above */
     padding: 10px 40px;
-    background-color: #2e432c;
-    color: white;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
-.logo {
-    font-size: 1.3rem;
-    font-weight: bold;
-    color: #fff;
-}
-
-.navbar-links {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-.nav-link {
-    color: #fff;
-    text-decoration: none;
-    font-size: 1rem;
-    padding: 8px 20px;
-    border-radius: 6px;
-    transition: background 0.3s;
-    font-weight: 500;
-}
-
-.nav-link:hover, .nav-link.active {
-    background: #55a84e;
-}
-
-.nav-help {
-    background-color: #55a84e;
-    color: #fff;
-    padding: 8px 20px;
-    border-radius: 6px;
-    font-weight: 600;
-}
-
+/* Search Bar */
 .search-bar-container {
     display: flex;
     align-items: center;
@@ -476,7 +604,15 @@ button[type="submit"]:hover,
     padding: 0;
 }
 
-/* Sidebar Styles */
+.nav-help {
+    background-color: #55a84e;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* --- Sidebar --- */
 .sidebar {
     width: 280px;
     background-color: #eae5e5;
@@ -539,10 +675,10 @@ button[type="submit"]:hover,
     margin: 5px 0 0 0;
 }
 
-/* Main Content & Product Styles */
+/* --- Main Content & Product Styles --- */
 .main-content {
     flex-grow: 1;
-     background-color: #3e523b;
+    background-color: #3e523b;
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     padding: 20px;
@@ -605,7 +741,7 @@ button[type="submit"]:hover,
     background-color: #55a84e;
     color: #fff;
     border: none;
-    padding: 8px 18px;
+    padding: 8px 18px; 
     border-radius: 6px;
     font-weight: 600;
     cursor: pointer;
@@ -621,105 +757,16 @@ button[type="submit"]:hover,
     margin-right: 6px;
 }
 
-/* Footer Styles */
-.footer {
-    width: 100%;
-    text-align: center;
-    padding: 18px 0 8px 0;
-    color: #666;
-    font-size: 0.95rem;
-    margin-top: 20px;
+/* Required asterisk and optional text styling */
+.required-asterisk {
+    color: black;
+    font-weight: bold;
+    margin-left: 2px;
 }
-/* Index */
-/* Parent container for both columns */
-section.left-box {
-  display: flex;
-  justify-content: space-between;
-  align-items: stretch; /* Ensures equal height */
-  gap: 20px;
-  padding: 20px;
-  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+.optional-text {
+    color: black;
+    font-style: italic;
+    font-size: 0.95em;
+    margin-left: 4px;
 }
 
-/* Left column styling */
-.left-column {
-  flex: 1;
-  min-width: 300px;
-  max-width: 600px;
-  padding: 20px;
- 
-  border-radius: 8px;
- 
-}
-
-/* Right box styling */
-.right-box {
-  flex: 1;
-  min-width: 250px;
-  max-width: 900px;
-  padding: 20px;
-
-  border-radius: 8px;
- 
-}
-
-/* Right column content */
-.right-column {
-  padding: 10px;
-  color: #000;
-  font-family: 'Times New Roman', Times, serif;
-  border-radius: 6px;
-  font-size: 15px;
-}
-
-/* Info panel styling */
-.info-panel {
-  margin-bottom: 20px;
-  padding: 10px;
-  background-color: #2e432c;
-  color: white;
-  font-family: 'Times New Roman', Times, serif;
-  border-radius: 6px;
-}
-.login-button {
-  text-align: center;
-  margin-top: 20px;
-}
-
-.btn {
-  display: inline-block;
-  background-color: #4CAF50;       /* Green background */
-  color: white;                    /* White text */
-  padding: 12px 24px;              /* Button size */
-  font-size: 16px;
-  font-weight: bold;
-  border: none;
-  border-radius: 30px;             /* Rounded edges */
-  text-decoration: none;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Soft shadow */
-  transition: background-color 0.3s ease;
-}
-
-.btn:hover {
-  background-color: #45a049;       /* Slightly darker on hover */
-}
-.marketplace-banner {
-  width: 60%;
-  height: auto;
-  border-radius: 8px;
-  object-fit: cover;
-  margin-left: 53%;
-
-}
-.index-wave-container {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  line-height: 0;
-}
-
-.index-wave {
-  display: block;
-  w
-  height: 30px;
-}
